@@ -100,14 +100,6 @@ idli, seqli, ugmlli = read_fasta_slice(input_fasta, 25, 50)
 * /testset/test_set1_173.fa is test set 1 (data from DBAASP), mentioned in LysisPeptica thesis, and the format was explained in /testset/format_explain.txt
 
 * LysisPeptica was also validated on Test Set 2, derived from our real-world wet-lab data, which is not publicly available.
-<p align="center">
-  <img src="./images/test2_concept.PNG" alt="test2_concept" width="700" height="190"/>
-</p>
-
-<p align="center">
-  <img src="./images/t2_ens_ys0-1.png" alt="t2_ens_ys0-1" width="700" height="574"/>
-</p>
-
 
 ---
 
